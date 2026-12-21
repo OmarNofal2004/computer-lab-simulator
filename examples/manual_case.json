@@ -1,0 +1,45 @@
+{
+  "config": {
+    "computers": 2,
+    "day_minutes": 10,
+    "session_limit": null,
+    "first_arrival": "at_opening",
+    "seed": 20261219,
+    "student_limit": 5,
+    "arrival_distribution": [
+      {
+        "value": 1,
+        "probability": 0.5
+      },
+      {
+        "value": 2,
+        "probability": 0.5
+      }
+    ],
+    "session_distribution": [
+      {
+        "value": 3,
+        "probability": 0.5
+      },
+      {
+        "value": 5,
+        "probability": 0.5
+      }
+    ]
+  },
+  "digits": {
+    "arrival": [
+      0,
+      0,
+      0,
+      5000
+    ],
+    "session": [
+      5000,
+      0,
+      0,
+      5000,
+      0
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+input,draws,seed,expected_mean,sample_mean,standard_error,within_5_se
+arrival,50000,173,2.25,2.23908,0.00507444578254611,True
+session,50000,173,47.75,47.5937,0.08469799289239387,True

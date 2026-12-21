@@ -1,0 +1,41 @@
+Verification executed at 2026-12-21T07:21:47.144707+00:00
+Python 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]
+
+COMMAND: python -m pip check
+No broken requirements found.
+
+EXIT CODE: 0
+
+COMMAND: python -m unittest discover -s tests -v
+test_default_run_and_stale_warning (test_app.AppTests.test_default_run_and_stale_warning) ... 2026-12-21 10:21:55.016 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Matplotlib is building the font cache; this may take a moment.
+ok
+test_manual_failure_preserves_previous_result (test_app.AppTests.test_manual_failure_preserves_previous_result) ... 2026-12-21 10:22:13.281 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_manual_run_and_scenario_comparison (test_app.AppTests.test_manual_run_and_scenario_comparison) ... 2026-12-21 10:22:17.088 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_complete_export_roundtrip (test_simulation.ExportTests.test_complete_export_roundtrip) ... ok
+test_experiments_repeat_and_export_config (test_simulation.ExportTests.test_experiments_repeat_and_export_config) ... ok
+test_all_digits_exact_counts_and_boundaries (test_simulation.ProbabilityTests.test_all_digits_exact_counts_and_boundaries) ... ok
+test_generated_means_within_five_standard_errors (test_simulation.ProbabilityTests.test_generated_means_within_five_standard_errors) ... ok
+test_zero_probability_and_invalid_tables (test_simulation.ProbabilityTests.test_zero_probability_and_invalid_tables) ... ok
+test_cap_keeps_requested_and_actual_separate (test_simulation.SimulationTests.test_cap_keeps_requested_and_actual_separate) ... ok
+test_closing_drains_and_utilization_clips (test_simulation.SimulationTests.test_closing_drains_and_utilization_clips) ... ok
+test_configuration_validation (test_simulation.SimulationTests.test_configuration_validation) ... ok
+test_departure_at_arrival_time (test_simulation.SimulationTests.test_departure_at_arrival_time) ... ok
+test_empty_day_and_exact_cutoff (test_simulation.SimulationTests.test_empty_day_and_exact_cutoff) ... ok
+test_exhausted_manual_digits_abort (test_simulation.SimulationTests.test_exhausted_manual_digits_abort) ... ok
+test_independent_hand_table (test_simulation.SimulationTests.test_independent_hand_table) ... ok
+test_many_runs_resource_and_conservation_invariants (test_simulation.SimulationTests.test_many_runs_resource_and_conservation_invariants) ... ok
+test_more_capacity_never_increases_wait_for_paired_inputs (test_simulation.SimulationTests.test_more_capacity_never_increases_wait_for_paired_inputs) ... ok
+test_one_computer (test_simulation.SimulationTests.test_one_computer) ... ok
+test_reproducibility_and_immutable_config (test_simulation.SimulationTests.test_reproducibility_and_immutable_config) ... ok
+test_simultaneous_arrivals (test_simulation.SimulationTests.test_simultaneous_arrivals) ... ok
+test_terminal_arrival_draw_is_recorded (test_simulation.SimulationTests.test_terminal_arrival_draw_is_recorded) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 25.827s
+
+OK
+
+EXIT CODE: 0
